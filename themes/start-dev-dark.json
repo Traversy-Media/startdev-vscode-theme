@@ -55,7 +55,7 @@
     "editorIndentGuide.background1": "#3b4048",
     "editorInlayHint.background": "#1C1C1E",
     "editorInlayHint.foreground": "#abb2bf",
-    "editorLineNumber.activeForeground": "#abb2bf",
+    "editorLineNumber.activeForeground": "#F1B467",
     "editorLineNumber.foreground": "#71717A",
     "editorMarkerNavigation.background": "#1C1C1E",
     "editorOverviewRuler.addedBackground": "#109868",
