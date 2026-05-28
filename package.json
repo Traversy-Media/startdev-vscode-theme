@@ -1,6 +1,7 @@
 {
   "name": "startdev-theme",
   "displayName": "start.dev",
+  "publisher": "bradtraversy",
   "version": "0.1.0",
   "engines": { "vscode": "^1.86.0" },
   "categories": ["Themes"],
