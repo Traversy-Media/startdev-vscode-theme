@@ -1,0 +1,16 @@
+{
+  "name": "startdev-theme",
+  "displayName": "start.dev",
+  "version": "0.1.0",
+  "engines": { "vscode": "^1.86.0" },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "start.dev",
+        "uiTheme": "vs-dark",
+        "path": "./themes/start-dev-dark.json"
+      }
+    ]
+  }
+}
