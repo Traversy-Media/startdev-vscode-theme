@@ -2,7 +2,7 @@
 
 A warm, low-contrast dark theme for VS Code. Same palette as the in-browser editor on [start.dev](https://start.dev) — graphite backgrounds, amber accents, and a quiet UI chrome so syntax does the talking.
 
-![start.dev theme preview](screenshots/preview.png)
+![start.dev theme preview](https://raw.githubusercontent.com/Traversy-Media/startdev-vscode-theme/main/screenshots/preview.png)
 
 ## Install
 
