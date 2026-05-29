@@ -1,10 +1,26 @@
 {
   "name": "startdev-theme",
   "displayName": "start.dev",
-  "publisher": "bradtraversy",
+  "description": "Warm, low-contrast dark theme matching the in-browser editor at start.dev.",
+  "publisher": "traversymedia",
   "version": "0.1.0",
+  "license": "MIT",
   "engines": { "vscode": "^1.86.0" },
   "categories": ["Themes"],
+  "keywords": ["theme", "dark", "color-theme", "one-dark", "warm"],
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0f172a",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Traversy-Media/startdev-vscode-theme.git"
+  },
+  "homepage": "https://github.com/Traversy-Media/startdev-vscode-theme#readme",
+  "bugs": {
+    "url": "https://github.com/Traversy-Media/startdev-vscode-theme/issues"
+  },
   "contributes": {
     "themes": [
       {

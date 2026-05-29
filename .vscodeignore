@@ -1,0 +1,7 @@
+.vscode/**
+.git/**
+.gitignore
+.DS_Store
+Thumbs.db
+*.vsix
+CHANGELOG.draft.md
